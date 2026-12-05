@@ -28,7 +28,7 @@ Si el juego cambia y empieza a usar datos, actualizaremos esta página y la fech
 
 ## Contacto
 
-Si tienes dudas sobre esta política, escríbenos a: **mmsg2199@gmail.com**
+Si tienes dudas sobre esta política, escríbenos a: **mssg2199@gmail.com**
 
 ---
 
@@ -46,4 +46,4 @@ The game is not directed at children under 13 and does not collect data from any
 
 If this changes, we will update this page before releasing that version.
 
-Contact: **mmsg2199@gmail.com**
+Contact: **mssg2199@gmail.com**
